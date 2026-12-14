@@ -1,0 +1,27 @@
+import type { ImageSourcePropType } from 'react-native';
+
+export const COVER_IMAGES: Record<string, ImageSourcePropType> = {
+  'shutter-island': require('../../assets/covers/shutter-island.jpg'),
+  'great-gatsby': require('../../assets/covers/great-gatsby.jpg'),
+  dune: require('../../assets/covers/dune.jpg'),
+  frankenstein: require('../../assets/covers/frankenstein.jpg'),
+  'gone-girl': require('../../assets/covers/gone-girl.jpg'),
+  'jekyll-hyde': require('../../assets/covers/jekyll-hyde.jpg'),
+  'no-country-for-old-men': require('../../assets/covers/no-country-for-old-men.jpg'),
+  'time-machine': require('../../assets/covers/time-machine.jpg'),
+  'the-martian': require('../../assets/covers/the-martian.jpg'),
+  'dorian-gray': require('../../assets/covers/dorian-gray.jpg'),
+  'do-androids-dream': require('../../assets/covers/do-androids-dream.jpg'),
+  'call-of-the-wild': require('../../assets/covers/call-of-the-wild.jpg'),
+  'twelve-years-a-slave': require('../../assets/covers/twelve-years-a-slave.jpg'),
+  'hidden-figures': require('../../assets/covers/hidden-figures.jpg'),
+  'into-the-wild': require('../../assets/covers/into-the-wild.jpg'),
+  'catch-me-if-you-can': require('../../assets/covers/catch-me-if-you-can.jpg'),
+  'wolf-of-wall-street': require('../../assets/covers/wolf-of-wall-street.jpg'),
+  'manga-death-note': require('../../assets/covers/manga-death-note.jpg'),
+  'manga-attack-on-titan': require('../../assets/covers/manga-attack-on-titan.jpg'),
+  'manga-demon-slayer': require('../../assets/covers/manga-demon-slayer.jpg'),
+  'manga-jujutsu-kaisen': require('../../assets/covers/manga-jujutsu-kaisen.jpg'),
+  'manga-fullmetal-alchemist': require('../../assets/covers/manga-fullmetal-alchemist.jpg'),
+  'manga-chainsaw-man': require('../../assets/covers/manga-chainsaw-man.jpg'),
+};
